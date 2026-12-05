@@ -4,25 +4,19 @@
 
 **Windows x64**　｜　**1〜4人（ソロ・オンライン協力）**
 
-[![空に浮かぶ神殿とDEMIURGOSのタイトルロゴ。クリックするとYouTubeで実プレイ動画が開きます。](media/title.webp)](https://youtu.be/TzueXTwTfPU)
+[![浮遊神殿の紫の中心部を、アリーナの騎士越しに見上げるシネマティックPVの表紙](media/pv-cover.webp)](media/demiurgos-cinematic-pv.mp4)
 
-**[▶ 実プレイ動画をYouTubeで見る](https://youtu.be/TzueXTwTfPU)**　·　[Windows版の配布ページ](https://github.com/Homira-ux/DEMIURGOS-Release/releases)
+**[▶ シネマティックPV（24秒）](media/demiurgos-cinematic-pv.mp4)**　·　**[実プレイ動画（YouTube）](https://youtu.be/TzueXTwTfPU)**　·　[Windows版の配布ページ](https://github.com/Homira-ux/DEMIURGOS-Release/releases)
 
 ## 作った攻撃が、戦闘でどう見えるか
 
-### タイムラインで攻撃を組む
+「浮遊神殿・連鎖の試練」では、連鎖する3つの円と、その右に置いた矩形の攻撃を組み合わせています。Creatorで連鎖の終点を動かし、同じボスのSolo戦闘で配置と回避のタイミングを確かめられます。
 
-下の作例では、連鎖する3つの円と、自由に置ける矩形の攻撃を組み合わせています。ステージプレビューで位置や大きさを調整し、タイムラインで発動のタイミングを決めます。
+| Creatorで攻撃を組む | アリーナで同じ攻撃に挑む |
+| --- | --- |
+| [![Creatorのタイムラインとステージプレビュー。3つの円と矩形を配置している。](media/pv-creator.webp)](media/pv-creator.webp) | [![Solo戦闘の通常HUD。制作画面と同じ3つの円と矩形が床の予兆に現れている。](media/pv-battle.webp)](media/pv-battle.webp) |
 
-![ボス制作画面。中央のプレビューに3つの円と選択中の矩形があり、下のタイムラインに2種類の攻撃が並んでいます。](media/creator.webp)
-
-### アリーナで同じ攻撃に挑む
-
-同じボスを再生した場面です。床には、手前から奥に並ぶ3つの円と、その右に矩形の予兆が光っています。自分で動いてかわしてみると、攻撃の間を抜けられるか、次の一撃までに余裕があるかを確かめられます。
-
-![戦闘画面。巨大なボスの前の円形アリーナに、制作画面で置いた3つの円と矩形がオレンジ色の予兆として現れています。](media/battle.webp)
-
-*画像は開発中のWindows版で撮影しています。*
+*PVと画像は開発中のWindows版を使用して撮影しました。*
 
 ## Windows版のダウンロードと起動
 
