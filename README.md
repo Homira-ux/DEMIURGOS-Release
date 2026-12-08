@@ -6,7 +6,7 @@
 
 [![浮遊神殿の紫の中心部を、アリーナの騎士越しに見上げるシネマティックPVの表紙](media/pv-cover.webp)](media/demiurgos-cinematic-pv.mp4)
 
-**[▶ シネマティックPV（24秒）](media/demiurgos-cinematic-pv.mp4)**　·　**[実プレイ動画（YouTube）](https://youtu.be/TzueXTwTfPU)**　·　[Windows版の配布ページ](https://github.com/Homira-ux/DEMIURGOS-Release/releases)
+**[▶ シネマティックPV（24秒）](media/demiurgos-cinematic-pv.mp4)**　·　[Windows版の配布ページ](https://github.com/Homira-ux/DEMIURGOS-Release/releases)
 
 ## 作った攻撃が、戦闘でどう見えるか
 
