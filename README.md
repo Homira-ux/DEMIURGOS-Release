@@ -4,9 +4,9 @@
 
 **Windows x64**　｜　**1〜4人（ソロ・オンライン協力）**
 
-[![浮遊神殿の紫の中心部を、アリーナの騎士越しに見上げるシネマティックPVの表紙](media/pv-cover.webp)](media/demiurgos-cinematic-pv.mp4)
+[![浮遊神殿の紫の中心部を、アリーナの騎士越しに見上げるシネマティックPVの表紙](media/pv-cover.webp)](https://youtu.be/4w1iU8Un7Ps)
 
-**[▶ シネマティックPV（24秒）](media/demiurgos-cinematic-pv.mp4)**　·　[Windows版の配布ページ](https://github.com/Homira-ux/DEMIURGOS-Release/releases)
+**[▶ シネマティックPV（YouTube・20.3秒）](https://youtu.be/4w1iU8Un7Ps)**　·　[Windows版の配布ページ](https://github.com/Homira-ux/DEMIURGOS-Release/releases)
 
 ## 作った攻撃が、戦闘でどう見えるか
 
