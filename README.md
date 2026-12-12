@@ -18,7 +18,7 @@ DEMIURGOSは、あなたがボス戦を創るアクションゲームです。�
 | --- | --- |
 | [![Creatorのタイムラインとステージプレビュー。3つの円と矩形を配置している。](media/pv-creator.webp)](media/pv-creator.webp) | [![Solo戦闘の通常HUD。制作画面と同じ3つの円と矩形が床の予兆に現れている。](media/pv-battle.webp)](media/pv-battle.webp) |
 
-*PVと画像は開発中のWindows版を使用して撮影しました。*
+*PVとスクリーンショットは、[Windows版 build-c27335054981](https://github.com/Homira-ux/DEMIURGOS-Release/releases/tag/build-c27335054981) と同じソースを使い、Unity上で撮影しました。*
 
 ## Windows版のダウンロードと起動
 
